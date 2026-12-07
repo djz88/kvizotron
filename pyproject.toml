@@ -41,7 +41,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "babel==2.18.0",
+    "babel==2.19.0",
     "mypy==2.4.1",
     "pytest==9.2.0",
     "pytest-django==4.14.0",
